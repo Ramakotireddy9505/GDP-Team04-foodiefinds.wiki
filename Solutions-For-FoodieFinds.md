@@ -1,0 +1,1 @@
+"Fortified Data Protection"-   Your peace of mind is paramount to us. With stringent measures in place, your user/admin information is meticulously safeguarded within our database, ensuring utmost safety and security. Trust in our commitment to preserving the confidentiality and integrity of your data."
