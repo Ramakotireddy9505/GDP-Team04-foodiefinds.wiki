@@ -5,7 +5,7 @@
 
 3. Malaya Sugandhin
 
-4. Jahnavi chava
+4. Jahnavi Chava
 
 5. Spandana Pandi
 
@@ -80,16 +80,3 @@ Calculate available seats by subtracting booked seats from total table capacity.
 ### When is the next meeting (no more than two weeks away)
 
  * Next meeting is on - 05/08/2024 
-
-
-
-  
-
-
-
-
-
- 
-
-
-
