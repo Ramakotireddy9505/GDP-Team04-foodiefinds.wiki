@@ -3,5 +3,7 @@ https://github.com/Ramakotireddy9505/GDP-Team04-foodiefinds/wiki/About-the-devel
 
 Link to "Problem Statement (Draft-1):https://github.com/Ramakotireddy9505/GDP-Team04-foodiefinds/wiki/Problem-statement-1
 
+link to Client Meeting 1-https://github.com/Ramakotireddy9505/GDP-Team04-foodiefinds/wiki/Client-Meeting-%E2%80%90-1
+
 
 
