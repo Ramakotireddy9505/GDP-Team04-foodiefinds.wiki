@@ -24,7 +24,7 @@ For a detailed overview of the required functionality, please refer to the Funct
 | Name                 | Role            | Position           | Contact Information     |
 |----------------------|-----------------|--------------------|-------------------------|
 | Malaya Sugandhini    | Developer       | Project Manager    | S566637@nwmissouri.edu |
-| Spandana Pandi       | Quality Assurance| Software Engineer | S565959@nwmissouri.edu |
+| Spandana Pandi       |  Developer      | Software Engineer | S565959@nwmissouri.edu |
 | Ramakotireddy Ragipindi | Manager       | Software Engineer  | S566606@nwmissouri.edu |
 | Akhila Mylavarapu    | Developer       | Software Engineer  | S566600@nwmissouri.edu |
 | Jahnavi chava        | Quality Assurance | Team Member      | S566948@nwmissouri.edu |
