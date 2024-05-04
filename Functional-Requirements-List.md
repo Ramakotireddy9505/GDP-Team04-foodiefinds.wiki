@@ -5,7 +5,7 @@
 
 •The system SHALL manage orders, deliveries, and restaurant operations, including task assignment to specific individuals or teams.
 
-** 2.Deadline Management**
+**2.Deadline Management**
 
 •The system SHALL set deadlines for order preparation, delivery, or reservation confirmations to ensure smooth operations.
 
