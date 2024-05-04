@@ -7,7 +7,7 @@ link to Client Meeting 1-https://github.com/Ramakotireddy9505/GDP-Team04-foodief
 
 link to Project Charter 1---https://github.com/Ramakotireddy9505/GDP-Team04-foodiefinds/wiki/Project-Charter-1
 
-link to Functional Requirements draft 1-  https://github.com/Ramakotireddy9505/GDP-Team04-foodiefinds/wiki/Functional-Requirements-List
+link to Functional Requirements list(Iteration 1)-  https://github.com/Ramakotireddy9505/GDP-Team04-foodiefinds/wiki/Functional-Requirements-List
 
 
 
