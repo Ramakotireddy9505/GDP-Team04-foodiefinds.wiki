@@ -43,8 +43,4 @@
 - Accessibility features to support users with disabilities and diverse needs.
 - Clear and concise messaging and instructions to guide users through the app's features and functionalities.
 
-## Maintainability
 
-- Well-documented codebase and system architecture to facilitate future enhancements and modifications.
-- Regular software updates and maintenance to address bugs, vulnerabilities, and performance optimizations.
-- Modular design to enable easy integration of new features and components as the application evolves.
