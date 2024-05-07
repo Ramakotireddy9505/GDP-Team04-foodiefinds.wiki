@@ -13,5 +13,7 @@ link to Functional Requirements list(Iteration 1)-  https://github.com/Ramakotir
 
 link to Non‐functional Requirements List (Iteration 1)--https://github.com/Ramakotireddy9505/GDP-Team04-foodiefinds/wiki/Non%E2%80%90functional-Requirements-List-(Iteration-1)
 
+link to Use Cases (Iteration 1)---https://github.com/Ramakotireddy9505/GDP-Team04-foodiefinds/wiki/Use-Cases-(Iteration-1)
+
 
 
