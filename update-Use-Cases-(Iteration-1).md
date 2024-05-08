@@ -58,7 +58,7 @@
 - **Output:** Display of sorted reviews to users.
 - **Results:** Users can easily find relevant reviews and make informed decisions about restaurants based on their sorting preferences.
 
-# Use Case 8: Reservation Booking
+# Use Case 7: Reservation Booking
 
 **Objective:** Users want to make reservations at restaurants through the application.
 
@@ -67,13 +67,3 @@
 - **Processing:** Display of available restaurants and reservation options, confirmation and generation of reservation details.
 - **Output:** Confirmation message displaying reservation details, optionally, notification confirming the reservation.
 - **Results:** Users can conveniently book reservations at restaurants through the application, ensuring a hassle-free dining experience.
-
-# Use Case 9: Reservation Confirmation
-
-**Objective:** Users want to receive confirmation of their restaurant reservations.
-
-**Interactions:**
-- **Input:** Receipt of reservation confirmation message, optionally, receipt of confirmation via email or SMS.
-- **Processing:** Verification and validation of reservation details, generation and delivery of confirmation message/email/SMS.
-- **Output:** Confirmation message/email/SMS containing reservation details, option to review and modify reservation details if needed.
-- **Results:** Users receive timely and accurate confirmation of their restaurant reservations, providing them with peace of mind and ensuring a smooth dining experience.
