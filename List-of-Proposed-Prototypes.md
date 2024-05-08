@@ -26,7 +26,7 @@ Features:
 2. APIs are utilized to retrieve information on restaurant availability and menu changes.
 3. Users can view the latest information on restaurant availability and menus within the app.
 
-### Fourth Prototype: Restaurant Search
+### Fourth Prototype: Restaurant Search based on personal recommendations
 Users can search for restaurants based on ratings and preferred cuisines.
 
 Features:
