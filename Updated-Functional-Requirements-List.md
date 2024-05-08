@@ -1,36 +1,56 @@
-**Restaurant Discovery:**
-- The system **shall** provide a user interface for browsing available restaurants based on location, cuisine, and other criteria.
-- The application **must** provide filters for refining search results, including options for price range, ratings, and types of food.
+## Functional Requirements
 
-**Reviews and Ratings:**
-- Each restaurant listing **shall** include user reviews and ratings.
-- Users **shall** be able to sort reviews by rating, date, or relevance for easier decision-making.
+1. **System Registration and Authentication:**
+   - The system SHALL validate user-provided personal information during registration, including name, email, and password.
+   - The system SHALL securely store user credentials.
+   - The system SHALL authenticate users during the login process.
+   - The system SHALL grant access to personalized features upon successful registration and authentication.
 
-**Reservation Management:**
-- FoodieFinds **shall** allow users to make restaurant reservations directly through the app.
-- The reservation interface **shall** include options for selecting the desired date, time, and party size.
+2. **Restaurant Exploration and Management:**
+   - The system SHALL allow users to navigate through the app to discover restaurants.
+   - The system SHALL enable users to search for restaurants based on ratings and preferred cuisines.
+   - The system SHALL facilitate admin input for adding restaurants and reviews.
+   - The system SHALL display restaurant listings and search results.
+   - The system SHALL seamlessly add new restaurants and reviews by admins.
+   - The system SHALL ensure a user-friendly browsing experience with easy access to top-rated restaurants.
 
-**Integration with Restaurant APIs:**
-- The application **must** connect with restaurant APIs to fetch real-time updates on table availability and menu changes.
-- Users **shall** have access to the latest information on available tables and menu items.
+3. **Integration with Restaurant Data Sources:**
+   - The system SHALL communicate with restaurant APIs for data retrieval.
+   - The system SHALL retrieve up-to-date information on restaurant availability and menus.
+   - The system SHALL display real-time updates on available tables and menu items to users.
 
-**Personalized Recommendations:**
-- FoodieFinds **shall** offer personalized restaurant recommendations based on user preferences and past dining experiences.
-- Recommendations **shall** be tailored to match the user's tastes and dining history.
+4. **Personalized Restaurant Search:**
+   - The system SHALL provide access to the restaurant search feature.
+   - The system SHALL allow users to enter search keywords and select filters.
+   - The system SHALL utilize search algorithms to match user criteria.
+   - The system SHALL display search results matching the user's criteria.
 
-**User Interface Requirements:**
-- The application's interface **shall** be user-friendly and intuitive, facilitating easy navigation and search functionality.
-- Restaurant profiles **shall** display photos, menus, and reviews to assist users in making informed decisions.
-- The reservation interface **shall** provide a seamless booking experience, with clear options for date, time, and party size selection.
+5. **Admin Review Management:**
+   - The system SHALL provide access to the restaurant management interface for admins.
+   - The system SHALL validate and securely store admin-contributed reviews.
+   - The system SHALL include admin-contributed reviews in the restaurant profiles.
 
-**Additional Features:**
-- The system **may** include saved preferences for restaurants.
-- The system **may** allow users to rate and review restaurants.
-- The system **may** provide recommendations based on user preferences and restaurant ratings.
-- The system **may** offer a user-friendly interface for exploring restaurant menus and specialties.
+6. **Sorting of Restaurant Reviews:**
+   - The system SHALL provide access to the reviews section of a restaurant.
+   - The system SHALL allow users to select sorting criteria for reviews.
+   - The system SHALL reorder reviews based on user-selected criteria.
+   - The system SHALL display sorted reviews to users.
 
-**Negative Requirements:**
-- The system **shall not** allow users to book orders directly.
-- The system **shall not** include any advertisements.
-- Sensitive data, including personal information, **shall** be securely handled and protected.
-- Without express user authorization, the system **shall not** share user data with third parties.
+7. **Restaurant Reservation Management:**
+   - The system SHALL offer a reservation section for users to book reservations at restaurants.
+   - The system SHALL allow users to select restaurant, date, time, and party size for the reservation.
+   - The system SHALL display available restaurants and reservation options.
+   - The system SHALL generate and display a confirmation message with reservation details upon booking.
+
+8. **Confirmation of Restaurant Reservations:**
+   - The system SHALL send a reservation confirmation message to users.
+   - The system MAY optionally send confirmation via email or SMS.
+   - The system SHALL verify and validate reservation details.
+   - The system SHALL provide an option to review and modify reservation details if needed.
+
+## Negative Requirements
+
+1. The system SHALL NOT allow users to book orders directly.
+2. The system SHALL NOT include any advertisements.
+3. Sensitive data, including personal information, SHALL be securely handled and protected.
+4. Without express user authorization, the system SHALL NOT share user data with third parties.
