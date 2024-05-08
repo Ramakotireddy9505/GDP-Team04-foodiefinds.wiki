@@ -42,12 +42,6 @@
    - The system SHALL display available restaurants and reservation options.
    - The system SHALL generate and display a confirmation message with reservation details upon booking.
 
-8. **Confirmation of Restaurant Reservations:**
-   - The system SHALL send a reservation confirmation message to users.
-   - The system MAY optionally send confirmation via email or SMS.
-   - The system SHALL verify and validate reservation details.
-   - The system SHALL provide an option to review and modify reservation details if needed.
-
 ## Negative Requirements
 
 1. The system SHALL NOT allow users to book orders directly.
