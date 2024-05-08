@@ -97,6 +97,8 @@
 
 **Results:** Users receive timely and accurate confirmation of their restaurant reservations, providing them with peace of mind and ensuring a smooth dining experience.
 
+![image](https://github.com/Ramakotireddy9505/GDP-Team04-foodiefinds/assets/142956615/cc2a3fe2-d255-4a3b-b6ff-a5aff2fa2703)
+
 
 
  
