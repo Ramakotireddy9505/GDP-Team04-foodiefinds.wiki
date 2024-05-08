@@ -15,5 +15,7 @@ link to Non‐functional Requirements List (Iteration 1)--https://github.com/Ram
 
 link to Use Cases (Iteration 1)---https://github.com/Ramakotireddy9505/GDP-Team04-foodiefinds/wiki/Use-Cases-(Iteration-1)
 
+Link to Use Case diagram: diagram.png
+
 
 
