@@ -17,4 +17,5 @@ link to Use Cases (Iteration 1)---https://github.com/Ramakotireddy9505/GDP-Team0
 
 Link to Use Case diagram: https://github.com/Ramakotireddy9505/GDP-Team04-foodiefinds/blob/main/diagram.png
 
+Link to List of Proposed Prototypes: https://github.com/Ramakotireddy9505/GDP-Team04-foodiefinds/wiki/List-of-Proposed-Prototypes
 
