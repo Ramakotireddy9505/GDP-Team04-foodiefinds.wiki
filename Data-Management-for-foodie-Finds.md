@@ -1,7 +1,7 @@
 
 **Data Management for FoodieFinds**
 
-**User Table:**
+**User Collection:**
 
 | Field       | Data Type  | Description                                       |
 |-------------|------------|---------------------------------------------------|
@@ -12,7 +12,7 @@
 | Role        | VARCHAR(100) | User role (admin or regular user).               |
 | Preferences | TEXT       | User's restaurant preferences (e.g., favorite cuisines). |
 
-**Restaurant Table:**
+**Restaurant Collection:**
 | Field               | Data Type    | Description                                               |
 |---------------------|--------------|-----------------------------------------------------------|
 | Restaurant ID       | INTEGER      | Unique identifier for each restaurant.                    |
@@ -27,7 +27,7 @@
 | Photos              | TEXT         | URLs to restaurant photos.                                |
 
 
-**Reservation Table:**
+**Reservation Collection:**
 
 | Field            | Data Type    | Description                                                       |
 |------------------|--------------|-------------------------------------------------------------------|
@@ -39,7 +39,7 @@
 | Party Size       | INTEGER      | Number of people in the reservation.                              |
 
 
-**Review Table:**
+**Review Collection:**
 | Field         | Data Type    | Description                                                             |
 |---------------|--------------|-------------------------------------------------------------------------|
 | Review ID     | INTEGER      | Unique identifier for each review.                                      |
