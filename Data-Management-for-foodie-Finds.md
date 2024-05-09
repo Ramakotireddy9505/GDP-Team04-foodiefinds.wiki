@@ -9,7 +9,7 @@
 
 •Fields: UserID, Name, Email, Password, Role, Preferences.
 
-**User Data :**
+**sample document of above collection :**
 ```
 {
   "UserID": "",
