@@ -51,19 +51,19 @@
 
 **Relationship between tables:**
 
-**Users Table:**
+**User Table:**
 One-to-Many Relationship with Reviews Table: One user can write many reviews.
 One-to-Many Relationship with Reservations Table: One user can make multiple reservations.
 
-**Restaurants Table:**
+**Restaurant Table:**
 One-to-Many Relationship with Reviews Table: One restaurant can have many reviews.
 One-to-Many Relationship with Reservations Table: One restaurant can have multiple reservations.
 
-**Reviews Table:**
+**Review Table:**
 Many-to-One Relationship with Users Table: Many reviews are written by one user.
 Many-to-One Relationship with Restaurants Table: Many reviews are for one restaurant.
 
-**Reservations Table:**
+**Reservation Table:**
 Many-to-One Relationship with Users Table: Many reservations are made by one user.
 Many-to-One Relationship with Restaurants Table: Many reservations are for one restaurant.
 
