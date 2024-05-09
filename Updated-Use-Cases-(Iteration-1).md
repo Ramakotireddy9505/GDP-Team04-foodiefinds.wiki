@@ -68,5 +68,4 @@
 - **Output:** Confirmation message displaying reservation details, optionally, notification confirming the reservation.
 - **Results:** Users can conveniently book reservations at restaurants through the application, ensuring a hassle-free dining experience.
 
-![image](https://github.com/Ramakotireddy9505/GDP-Team04-foodiefinds/assets/142956615/d5f72586-3cf5-4e68-bf9c-7b63f0fb55b9)
-
+![image](https://github.com/Ramakotireddy9505/GDP-Team04-foodiefinds/assets/142956615/fff74a24-f2b7-4066-a030-7d2c0143463c)
