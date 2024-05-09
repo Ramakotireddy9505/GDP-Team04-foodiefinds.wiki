@@ -10,6 +10,7 @@
 •Fields: UserID, Name, Email, Password, Role, Preferences.
 
 **2.Restaurants Collection:**
+
 •Each document in the "restaurants" collection represents a restaurant.
 
 •Fields: RestaurantID, Name, Location, Cuisine, PriceRange, AverageRating, OpenHours, MenuItems, TableAvailability, Photos.
@@ -35,18 +36,18 @@
 
 **Requirements to Data Storage:**
 
-**System Registration and Authentication:** User registration and authentication data are stored in the Users table, including name, email, and password fields. Role-based access control ensures that only authenticated users with appropriate roles can access personalized features.
+**System Registration and Authentication:** User registration and authentication data are stored in the Users collection, including name, email, and password fields. Role-based access control ensures that only authenticated users with appropriate roles can access personalized features.
 
-**Restaurant Exploration and Management:** Restaurant data is stored in the Restaurants table, including details such as name, location, cuisine, ratings, and menu items. Admins can add new restaurants and reviews through the admin interface, which updates the Restaurants and Reviews tables accordingly. 
+**Restaurant Exploration and Management:** Restaurant data is stored in the Restaurants collection, including details such as name, location, cuisine, ratings, and menu items. Admins can add new restaurants and reviews through the admin interface, which updates the Restaurants and Reviews Collections accordingly. 
 
 
-**Integration with Restaurant Data Sources:** Real-time updates on restaurant availability and menus are fetched from external restaurant APIs and stored in the Restaurants table. 
+**Integration with Restaurant Data Sources:** Real-time updates on restaurant availability and menus are fetched from external restaurant APIs and stored in the Restaurants collection. 
 
-**Personalized Restaurant Search:** User preferences stored in the Users table are utilized for personalized restaurant recommendations and search criteria. Search algorithms match user criteria with restaurant data stored in the Restaurants table to display relevant search results.
+**Personalized Restaurant Search:** User preferences stored in the Users collection are utilized for personalized restaurant recommendations and search criteria. Search algorithms match user criteria with restaurant data stored in the Restaurants collection to display relevant search results.
 
-**Admin Review Management:** Admin-contributed reviews are securely stored in the Reviews table, linked to the respective restaurant and user IDs.
+**Admin Review Management:** Admin-contributed reviews are securely stored in the Reviews collection, linked to the respective restaurant and user IDs.
 
-**Sorting of Restaurant Reviews:** Reviews associated with each restaurant are stored in the Reviews table and can be sorted based on user-selected criteria.
+**Sorting of Restaurant Reviews:** Reviews associated with each restaurant are stored in the Reviews collection and can be sorted based on user-selected criteria.
 
-**Restaurant Reservation Management:** Reservation details, including restaurant, date, time, and party size, are stored in the Reservations table. Available restaurants and reservation options are fetched from the Reservations table to facilitate the booking process.
+**Restaurant Reservation Management:** Reservation details, including restaurant, date, time, and party size, are stored in the Reservations collection. Available restaurants and reservation options are fetched from the Reservations collection to facilitate the booking process.
 
