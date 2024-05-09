@@ -6,20 +6,24 @@
 **1.Users Collection:**
 
 •Each document in the "users" collection represents a user.
+
 •Fields: UserID, Name, Email, Password, Role, Preferences.
 
 **2.Restaurants Collection:**
 •Each document in the "restaurants" collection represents a restaurant.
+
 •Fields: RestaurantID, Name, Location, Cuisine, PriceRange, AverageRating, OpenHours, MenuItems, TableAvailability, Photos.
 
 **3.Reservations Collection:**
 
 •Each document in the "reservations" collection represents a reservation.
+
 •Fields: ReservationID, UserID, RestaurantID, Date, Time, PartySize.
 
 **4.Reviews Collection:**
 
 •Each document in the "reviews" collection represents a review.
+
 •Fields: ReviewID, UserID, RestaurantID, Rating, ReviewText, Date.
 
 
