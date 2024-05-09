@@ -16,7 +16,7 @@ link to Non‐functional Requirements List (Iteration 1)--https://github.com/Ram
 link to Use Cases (Iteration 1)---https://github.com/Ramakotireddy9505/GDP-Team04-foodiefinds/wiki/Use-Cases-(Iteration-1)
 
 
-Link to  Updated Use Cases (Iteration 1)---- https://github.com/Ramakotireddy9505/GDP-Team04-foodiefinds/wiki/update-Use-Cases-(Iteration-1)
+Link to  Updated Use Cases (Iteration 1)---- https://github.com/Ramakotireddy9505/GDP-Team04-foodiefinds/wiki/Updated-Use-Cases-(Iteration-1)
 
 Link to List of Proposed Prototypes: https://github.com/Ramakotireddy9505/GDP-Team04-foodiefinds/wiki/List-of-Proposed-Prototypes
 
