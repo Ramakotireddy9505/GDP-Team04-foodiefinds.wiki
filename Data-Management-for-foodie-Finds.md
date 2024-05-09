@@ -9,7 +9,7 @@
 
 •Fields: UserID, Name, Email, Password, Role, Preferences.
 
-Json Format:
+**User Data :**
 ```
 {
   "UserID": "",
@@ -27,11 +27,40 @@ Json Format:
 
 •Fields: RestaurantID, Name, Location, Cuisine, PriceRange, AverageRating, OpenHours, MenuItems, TableAvailability, Photos.
 
+Sample document in collection:
+```
+{
+  "RestaurantID": "",
+  "Name": "",
+  "Location": "",
+  "Cuisine": "",
+  "PriceRange": "",
+  "AverageRating": "",
+  "OpenHours": "",
+  "MenuItems": "",
+  "TableAvailability": "",
+  "Photos": ""
+}
+```
+
 **3.Reservations Collection:**
 
 •Each document in the "reservations" collection represents a reservation.
 
 •Fields: ReservationID, UserID, RestaurantID, Date, Time, PartySize.
+
+sample document of above collection:
+
+```
+{
+  "ReservationID": "",
+  "UserID": "",
+  "RestaurantID": "",
+  "Date": "",
+  "Time": "",
+  "PartySize": ""
+}
+```
 
 **4.Reviews Collection:**
 
@@ -39,6 +68,18 @@ Json Format:
 
 •Fields: ReviewID, UserID, RestaurantID, Rating, ReviewText, Date.
 
+sample document of above collection:
+
+```
+{
+  "ReviewID": "",
+  "UserID": "",
+  "RestaurantID": "",
+  "Rating": "",
+  "ReviewText": "",
+  "Date": ""
+}
+```
 
 **Initial Plans to Secure Data:**
 
