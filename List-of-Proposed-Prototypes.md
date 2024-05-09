@@ -70,11 +70,3 @@ Features:
 3. A clear presentation of possible alternatives based on user decision. 
 4. A concise and clear confirmation message with reservation data
 
-### Ninth Prototype: Reservation Confirmation System
-Users want confirmation of their restaurant reservations.
-
-Features:
-1. Check and validate booking details for accuracy. 
-2. Compose and deliver confirmation messages via text message.
-3. A clear and concise confirmation message with reservation information such as date, time and restaurant name.
-
