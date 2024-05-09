@@ -77,12 +77,12 @@ Many-to-One Relationship with Restaurants Table: Many reservations are for one r
 
 **System Registration and Authentication:** User registration and authentication data are stored in the Users table, including name, email, and password fields. Role-based access control ensures that only authenticated users with appropriate roles can access personalized features.
 
-**Restaurant Exploration and Management: **Restaurant data is stored in the Restaurants table, including details such as name, location, cuisine, ratings, and menu items. Admins can add new restaurants and reviews through the admin interface, which updates the Restaurants and Reviews tables accordingly. 
+**Restaurant Exploration and Management:** Restaurant data is stored in the Restaurants table, including details such as name, location, cuisine, ratings, and menu items. Admins can add new restaurants and reviews through the admin interface, which updates the Restaurants and Reviews tables accordingly. 
 
 
 **Integration with Restaurant Data Sources:** Real-time updates on restaurant availability and menus are fetched from external restaurant APIs and stored in the Restaurants table. Personalized Restaurant Search: User preferences stored in the Users table are utilized for personalized restaurant recommendations and search criteria. Search algorithms match user criteria with restaurant data stored in the Restaurants table to display relevant search results.
 
-**Admin Review Management:**Admin-contributed reviews are securely stored in the Reviews table, linked to the respective restaurant and user IDs.
+**Admin Review Management:** Admin-contributed reviews are securely stored in the Reviews table, linked to the respective restaurant and user IDs.
 
 **Sorting of Restaurant Reviews:** Reviews associated with each restaurant are stored in the Reviews table and can be sorted based on user-selected criteria.
 
