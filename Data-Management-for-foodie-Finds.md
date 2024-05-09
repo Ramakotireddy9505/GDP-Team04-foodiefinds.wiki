@@ -69,7 +69,7 @@ Many-to-One Relationship with Restaurants Table: Many reservations are for one r
 
 **Initial Plans to Secure Data:**
 
-**Access Restriction: **Implement role-based access control (RBAC) to restrict access to certain features or data based on user roles (admin or regular user). Ensure that only admins have access to functionalities related to restaurant and review management. Regular users should only have access to features such as restaurant discovery and reservation. 
+**Access Restriction:**Implement role-based access control (RBAC) to restrict access to certain features or data based on user roles (admin or regular user). Ensure that only admins have access to functionalities related to restaurant and review management. Regular users should only have access to features such as restaurant discovery and reservation. 
 
 **Encryption:** Utilize hashing algorithms (e.g., bcrypt) to securely encrypt and store user passwords in the database. Ensure that sensitive data fields (e.g., passwords, email addresses) are encrypted before storage. Use SSL/TLS encryption to secure data transmission between the client application and the server. Mapping of Functional 
 
@@ -82,7 +82,7 @@ Many-to-One Relationship with Restaurants Table: Many reservations are for one r
 
 **Integration with Restaurant Data Sources:** Real-time updates on restaurant availability and menus are fetched from external restaurant APIs and stored in the Restaurants table. Personalized Restaurant Search: User preferences stored in the Users table are utilized for personalized restaurant recommendations and search criteria. Search algorithms match user criteria with restaurant data stored in the Restaurants table to display relevant search results.
 
-**Admin Review Management: **Admin-contributed reviews are securely stored in the Reviews table, linked to the respective restaurant and user IDs.
+**Admin Review Management:**Admin-contributed reviews are securely stored in the Reviews table, linked to the respective restaurant and user IDs.
 
 **Sorting of Restaurant Reviews:** Reviews associated with each restaurant are stored in the Reviews table and can be sorted based on user-selected criteria.
 
