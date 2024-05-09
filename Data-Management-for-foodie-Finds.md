@@ -9,6 +9,18 @@
 
 •Fields: UserID, Name, Email, Password, Role, Preferences.
 
+Json Format:
+```
+{
+  "UserID": "",
+  "Name": "",
+  "Email": "",
+  "Password": "",
+  "Role": "",
+  "Preferences": ""
+}
+```
+
 **2.Restaurants Collection:**
 
 •Each document in the "restaurants" collection represents a restaurant.
