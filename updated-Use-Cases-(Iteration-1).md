@@ -67,3 +67,6 @@
 - **Processing:** Display of available restaurants and reservation options, confirmation and generation of reservation details.
 - **Output:** Confirmation message displaying reservation details, optionally, notification confirming the reservation.
 - **Results:** Users can conveniently book reservations at restaurants through the application, ensuring a hassle-free dining experience.
+
+![image](https://github.com/Ramakotireddy9505/GDP-Team04-foodiefinds/assets/142956615/79c30306-4742-4674-afa8-332ced8bf65b)
+
