@@ -1,71 +1,27 @@
 
 **Data Management for FoodieFinds**
 
-**User Collection:**
-
-| Field       | Data Type  | Description                                       |
-|-------------|------------|---------------------------------------------------|
-| User ID     | INTEGER    | Unique identifier for each user.                  |
-| Name        | VARCHAR(100) | User's full name.                               |
-| Email       | VARCHAR(100) | User's email address.                           |
-| Password    | VARCHAR(255) | Encrypted password for user authentication.      |
-| Role        | VARCHAR(100) | User role (admin or regular user).               |
-| Preferences | TEXT       | User's restaurant preferences (e.g., favorite cuisines). |
-
-**Restaurant Collection:**
-| Field               | Data Type    | Description                                               |
-|---------------------|--------------|-----------------------------------------------------------|
-| Restaurant ID       | INTEGER      | Unique identifier for each restaurant.                    |
-| Name                | VARCHAR(100) | Name of the restaurant.                                   |
-| Location            | VARCHAR(255) | Location of the restaurant (address, city, state, zip code). |
-| Cuisine             | VARCHAR(100) | Type of cuisine served at the restaurant.                 |
-| Price Range         | VARCHAR(50)  | Price range category (e.g., $, $$, $$$).                  |
-| Average Rating      | DECIMAL      | Overall rating of the restaurant.                         |
-| Open Hours          | VARCHAR(255) | Operating hours of the restaurant.                        |
-| Menu Items          | TEXT         | List of menu items offered by the restaurant.             |
-| Table Availability  | TEXT         | Real-time availability of tables.                         |
-| Photos              | TEXT         | URLs to restaurant photos.                                |
 
 
-**Reservation Collection:**
+**1.Users Collection:**
 
-| Field            | Data Type    | Description                                                       |
-|------------------|--------------|-------------------------------------------------------------------|
-| Reservation ID   | INTEGER      | Unique identifier for each reservation.                           |
-| User ID          | INTEGER      | User ID of the reserving user (Foreign Key to Users).             |
-| Restaurant ID    | INTEGER      | Restaurant ID for the reservation (Foreign Key to Restaurants).    |
-| Date             | DATE         | Date of the reservation.                                          |
-| Time             | TIME         | Time of the reservation.                                          |
-| Party Size       | INTEGER      | Number of people in the reservation.                              |
+•Each document in the "users" collection represents a user.
+•Fields: UserID, Name, Email, Password, Role, Preferences.
 
+**2.Restaurants Collection:**
+•Each document in the "restaurants" collection represents a restaurant.
+•Fields: RestaurantID, Name, Location, Cuisine, PriceRange, AverageRating, OpenHours, MenuItems, TableAvailability, Photos.
 
-**Review Collection:**
-| Field         | Data Type    | Description                                                             |
-|---------------|--------------|-------------------------------------------------------------------------|
-| Review ID     | INTEGER      | Unique identifier for each review.                                      |
-| User ID       | INTEGER      | User ID of the reviewer (Foreign Key to Users).                         |
-| Restaurant ID | INTEGER      | Restaurant ID being reviewed (Foreign Key to Restaurants).               |
-| Rating        | DECIMAL      | Rating given by the user (out of 5 stars).                              |
-| Review Text   | TEXT         | Review text provided by the user.                                       |
-| Date          | DATETIME     | Date when the review was submitted.                                     |
+**3.Reservations Collection:**
 
-**Relationship between tables:**
+•Each document in the "reservations" collection represents a reservation.
+•Fields: ReservationID, UserID, RestaurantID, Date, Time, PartySize.
 
-**User Table:**
-One-to-Many Relationship with Reviews Table: One user can write many reviews.
-One-to-Many Relationship with Reservations Table: One user can make multiple reservations.
+**4.Reviews Collection:**
 
-**Restaurant Table:**
-One-to-Many Relationship with Reviews Table: One restaurant can have many reviews.
-One-to-Many Relationship with Reservations Table: One restaurant can have multiple reservations.
+•Each document in the "reviews" collection represents a review.
+•Fields: ReviewID, UserID, RestaurantID, Rating, ReviewText, Date.
 
-**Review Table:**
-Many-to-One Relationship with Users Table: Many reviews are written by one user.
-Many-to-One Relationship with Restaurants Table: Many reviews are for one restaurant.
-
-**Reservation Table:**
-Many-to-One Relationship with Users Table: Many reservations are made by one user.
-Many-to-One Relationship with Restaurants Table: Many reservations are for one restaurant.
 
 **Initial Plans to Secure Data:**
 
