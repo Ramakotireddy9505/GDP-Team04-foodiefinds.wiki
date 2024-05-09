@@ -61,4 +61,3 @@ Features:
 2. Easy selection of restaurant, day, time, and group size. 
 3. A clear presentation of possible alternatives based on user decision. 
 4. A concise and clear confirmation message with reservation data
-
