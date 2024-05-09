@@ -9,9 +9,9 @@
 
 ## Security
 
-- Secure user authentication with protection against unauthorized access.
-- Encryption of sensitive data including personal preferences, reservation, and payment information.
-- Protection against cyber threats and unauthorized access to user accounts or restaurant data.
+- Ensure only authorized users access the system securely.
+- Protect user and admin data stored in Firebase Firestore collections with encryption.
+- Regularly backup data and have a recovery plan in place.
 
 ## Stability
 
