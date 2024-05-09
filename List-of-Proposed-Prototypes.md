@@ -53,15 +53,7 @@ Features:
 2. Reviews are reordered based on the user-selected sorting criteria.
 3. The sorted reviews are displayed to users in the reviews section of the restaurant.
 
-### Seventh Prototype: Social Login
-Users can log in to the app using their social network accounts.
-
-Features:
-1. Users are provided with a clear choice to utilize social login via Firebase during the login process, enabling easy selection of networks such as Facebook or Google.
-2. The interface features user-friendly input fields integrated with Firebase authentication, ensuring secure handling of social network credentials.
-3. Upon successful authentication via Firebase, users enjoy instant access to the app's features, which are seamlessly personalized with social data, ensuring a smooth and responsive user experience.
-
-### Eighth Prototype: Reservation Booking
+### Seventh Prototype: Reservation Booking
 Users want to make reservations at restaurants through the application.
 
 Features:
