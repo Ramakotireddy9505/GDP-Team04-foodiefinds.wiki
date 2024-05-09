@@ -20,3 +20,6 @@ Link to  Updated Use Cases (Iteration 1)---- https://github.com/Ramakotireddy950
 
 Link to List of Proposed Prototypes: https://github.com/Ramakotireddy9505/GDP-Team04-foodiefinds/wiki/List-of-Proposed-Prototypes
 
+
+Link to Data management Plan(Iteration 1)- https://github.com/Ramakotireddy9505/GDP-Team04-foodiefinds/wiki/Data-Management-for-foodie-Finds
+
