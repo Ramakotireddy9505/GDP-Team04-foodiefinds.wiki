@@ -42,8 +42,7 @@
    - The system SHALL display available restaurants and reservation options.
    - The system SHALL generate and display a confirmation message with reservation details upon booking.
 
-8.**Favorites Management:**
-
+8. **Favorites Management:**
     -The system SHALL provide users with the ability to mark restaurants or recipes as favorites.
     -The system SHALL allow users to view a list of their favorite restaurants or recipes.
     -The system SHALL enable users to remove restaurants from their favorites list.
