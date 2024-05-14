@@ -26,3 +26,4 @@ Link to Data management Plan(Iteration 1)- https://github.com/Ramakotireddy9505/
 
 link to Functional Requirements List (Iteration 2)------https://github.com/Ramakotireddy9505/GDP-Team04-foodiefinds/wiki/Functional-Requirements-List-(Iteration-2)
 
+Link to List of Proposed Prototypes Iteration 2:https://github.com/Ramakotireddy9505/GDP-Team04-foodiefinds/wiki/List-of-Proposed-Prototypes-Iteration-2
