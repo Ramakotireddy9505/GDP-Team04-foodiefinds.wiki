@@ -1,6 +1,5 @@
 
 
-**List of Proposed Prototypes (Iteration 2)**
 
 **Project: Foodie Finds - Web Application**
 
