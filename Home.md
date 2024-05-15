@@ -23,6 +23,8 @@ Link to List of Proposed Prototypes: https://github.com/Ramakotireddy9505/GDP-Te
 
 Link to Data management Plan(Iteration 1)- https://github.com/Ramakotireddy9505/GDP-Team04-foodiefinds/wiki/Data-Management-for-foodie-Finds
 
+Link to Data Management Plan (Iteration 2)- https://github.com/Ramakotireddy9505/GDP-Team04-foodiefinds/wiki/Data-Management-Plan-(Iteration-2)
+
 
 link to Functional Requirements List (Iteration 2)------https://github.com/Ramakotireddy9505/GDP-Team04-foodiefinds/wiki/Functional-Requirements-List-(Iteration-2)
 
