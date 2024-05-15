@@ -1,5 +1,5 @@
 
-**Data Management for FoodieFinds**
+**Data Management for Foodie Finds**
 
 
 
@@ -83,23 +83,20 @@ sample document of above collection:
 
 **Initial Plans to Secure Data:**
 
-**Access Restriction:** Implement role-based access control (RBAC) to restrict access to certain features or data based on user roles (admin or regular user). Ensure that only admins have access to functionalities related to restaurant and review management. Regular users should only have access to features such as restaurant discovery and reservation. 
-
+**Access Restriction:** Use role-based access control (RBAC) to restrict access depending on user role. Admins will oversee restaurant and review features, while regular users will concentrate on restaurant discovery and reservations. 
 
 **Requirements to Data Storage:**
 
-**System Registration and Authentication:** User registration and authentication data are stored in the Users collection, including name, email, and password fields. Role-based access control ensures that only authenticated users with appropriate roles can access personalized features.
+**System Registration and Authentication:** Store user registration and authentication data in the Users collection, which includes fields like name, email, and password. RBAC ensures that personalized features are only accessible to verified users with the proper roles.
 
-**Restaurant Exploration and Management:** Restaurant data is stored in the Restaurants collection, including details such as name, location, cuisine, ratings, and menu items. Admins can add new restaurants and reviews through the admin interface, which updates the Restaurants and Reviews Collections accordingly. 
+**Restaurant Exploration and Management:** Maintain restaurant data in the Restaurants collection, such as name, location, cuisine, ratings, and menu items. Admins can edit this information through the admin interface, which is synced with the Restaurants and Reviews collections.
 
+**Integration with Restaurant Data Sources:** Fetch real-time changes on restaurant availability and menus from external APIs and save them to the Restaurants collection.
 
-**Integration with Restaurant Data Sources:** Real-time updates on restaurant availability and menus are fetched from external restaurant APIs and stored in the Restaurants collection. 
+**Personalized Restaurant Search:** Use user preferences from the Users collection to make personalized recommendations. Search engines match user criteria to restaurant data in the Restaurants collection to produce relevant results.
 
-**Personalized Restaurant Search:** User preferences stored in the Users collection are utilized for personalized restaurant recommendations and search criteria. Search algorithms match user criteria with restaurant data stored in the Restaurants collection to display relevant search results.
+**Admin Review Management:** Securely store admin-contributed reviews in the Reviews collection, which are tied to specific restaurant and user IDs.
 
-**Admin Review Management:** Admin-contributed reviews are securely stored in the Reviews collection, linked to the respective restaurant and user IDs.
+**Sorting of Restaurant Reviews:** Restaurant reviews can be saved in the Reviews collection and sorted according to user preferences.
 
-**Sorting of Restaurant Reviews:** Reviews associated with each restaurant are stored in the Reviews collection and can be sorted based on user-selected criteria.
-
-**Restaurant Reservation Management:** Reservation details, including restaurant, date, time, and party size, are stored in the Reservations collection. Available restaurants and reservation options are fetched from the Reservations collection to facilitate the booking process.
-
+**Restaurant Reservation Management:** The Reservations collection contains reservation information such as the restaurant, date, time, and number of guests. To streamline the booking process, select available restaurants and reservation options from the Reservations collection.
