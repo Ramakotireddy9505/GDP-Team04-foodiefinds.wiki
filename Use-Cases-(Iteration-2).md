@@ -72,3 +72,6 @@
 - **Processing:** Update and manage the favorites list based on user actions.
 - **Output:** Display the updated favorites list to the user.
 - **Results:** Users can easily manage their favorites, enhancing their experience with personalized lists.
+
+![image](https://github.com/Ramakotireddy9505/GDP-Team04-foodiefinds/assets/142956615/a47bdce0-0098-44d7-90d0-99869f0a8686)
+
