@@ -38,9 +38,14 @@
 
 7. **Restaurant Reservation Management:**
    - The system SHALL offer a reservation section for users to book reservations at restaurants.
-   - The system SHALL allow users to select restaurant, date, time, and party size for the reservation.
+   - The system SHALL allow users to select a restaurant, date, time, and party size for the reservation.
    - The system SHALL display available restaurants and reservation options.
    - The system SHALL generate and display a confirmation message with reservation details upon booking.
+8. **Favorites Management**
+    - The system SHALL provide users with the ability to mark restaurants or recipes as favorites.
+    - The system SHALL allow users to view a list of their favorite restaurants or recipes.
+    - The system SHALL enable users to remove restaurants from their favorites list.
+
 
 ## Negative Requirements
 
