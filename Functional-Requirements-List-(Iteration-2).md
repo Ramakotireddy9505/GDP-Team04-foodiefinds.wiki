@@ -29,6 +29,12 @@
 - The system SHALL offer a reservation section for users to book reservations at restaurants.
 - The system SHALL allow users to select restaurant, date, time, and party size for the reservation.
 
+## 8. Favorites Management
+- The system SHALL provide users with the ability to mark restaurants or recipes as favorites.
+- The system SHALL allow users to view a list of their favorite restaurants or recipes.
+- The system SHALL enable users to remove restaurants from their favorites list.
+
+
 # Negative Requirements
 1. The system SHALL NOT allow users to book orders directly.
 2. The system SHALL NOT include any advertisements.
