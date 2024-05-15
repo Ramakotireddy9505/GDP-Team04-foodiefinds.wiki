@@ -81,7 +81,7 @@ sample document of above collection:
 }
 ```
 
-**Initial Plans to Secure Data:**
+**Initial Plan to Secure Data:**
 
 **Access Restriction:** Use role-based access control (RBAC) to restrict access depending on user role. Admins will oversee restaurant and review features, while regular users will concentrate on restaurant discovery and reservations. 
 
