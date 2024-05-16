@@ -95,7 +95,7 @@
 }
 ```
 
-### **Instructions to Load the Json Files into the firebase:**
+### **Instructions to Load the JSON Files into the firebase:**
 1.	First Firebase project need to set up and configured. This can be done in Firebase console.
 2.	Install the Firebase CLI in Your local machine.
 3.	Make sure that the JSON data in the file need to be in formatted.
