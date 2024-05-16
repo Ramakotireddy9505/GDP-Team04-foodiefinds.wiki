@@ -6,7 +6,7 @@
 
 * your developer about pages -   https://github.com/Ramakotireddy9505/GDP-Team04-foodiefinds/wiki/About-the-developers
 
-**Design**
+**Design :**
 
 **Contents:**
  
