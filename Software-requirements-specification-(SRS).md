@@ -6,6 +6,8 @@
 
 * your developer about pages -   https://github.com/Ramakotireddy9505/GDP-Team04-foodiefinds/wiki/About-the-developers
 
+* problem statement -  https://github.com/Ramakotireddy9505/GDP-Team04-foodiefinds/wiki/Problem-Statement-(Draft-2)
+
 **Design :**
 
 **Contents:**
