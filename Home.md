@@ -37,4 +37,4 @@ link to Use Cases (Iteration 2)--->https://github.com/Ramakotireddy9505/GDP-Team
 
 Software Requirement Specification -- https://github.com/Ramakotireddy9505/GDP-Team04-foodiefinds/wiki/Software-requirements-specification-(SRS)
 
-Link to seed data: https://github.com/Ramakotireddy9505/GDP-Team04-foodiefinds/wiki/Seed-Data
+Link to Seed Data: https://github.com/Ramakotireddy9505/GDP-Team04-foodiefinds/wiki/Seed-Data
