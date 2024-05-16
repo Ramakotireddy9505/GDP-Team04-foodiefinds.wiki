@@ -21,4 +21,4 @@
 * Proposed Prototypes -https://github.com/Ramakotireddy9505/GDP-Team04-foodiefinds/wiki/List-of-Proposed-Prototypes-Iteration-2,
 
 
- **Meeting Minutes** - https://github.com/Ramakotireddy9505/GDP-Team04-foodiefinds/wiki/Client-Meeting-%E2%80%90-1* 
+ **Meeting Minutes** - https://github.com/Ramakotireddy9505/GDP-Team04-foodiefinds/wiki/Client-Meeting-%E2%80%90-1 
