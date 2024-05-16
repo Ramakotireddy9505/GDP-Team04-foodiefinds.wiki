@@ -34,3 +34,5 @@ Iteration-2
 Problem Statement (Draft 2)----https://github.com/Ramakotireddy9505/GDP-Team04-foodiefinds/wiki/Problem-Statement-(Draft-2)
 
 link to Use Cases (Iteration 2)--->https://github.com/Ramakotireddy9505/GDP-Team04-foodiefinds/wiki/Use-Cases-(Iteration-2)
+
+Software Requirement Specification -- https://github.com/Ramakotireddy9505/GDP-Team04-foodiefinds/wiki/Software-requirements-specification-(SRS)
