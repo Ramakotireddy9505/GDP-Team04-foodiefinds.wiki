@@ -5,8 +5,7 @@
   "Name": "",
   "Email": "",
   "Password": "",
-  "Role": "",
-  "Preferences": ""
+  "Role": ""
 }
 ```
 ### **Dummy data:**
@@ -16,8 +15,7 @@
   “Name”: “John”,
   “Email”: “john@gmail.com”, 
   “Password”: “hashed_password”,
-  “Role”: “user”,
-  “Preferences”: [“Searching Restaurants”]
+  “Role”: “user”
 }
 ```
 
