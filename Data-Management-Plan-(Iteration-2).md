@@ -17,7 +17,6 @@
   "Email": "",
   "Password": "",
   "Role": "",
-  "Preferences": ""
 }
 ```
 
