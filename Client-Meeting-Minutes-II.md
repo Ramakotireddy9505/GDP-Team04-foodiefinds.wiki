@@ -1,4 +1,4 @@
-Who was present
+**Who was present**
 
 Spandana Pandi
 Akhila Mylavarapu
@@ -6,11 +6,11 @@ Jahnavi chava
 Malaya Sugandhin
 Ramakoti Ragipindi
 
-Meeting agenda
+**Meeting agenda**
 
 The meeting agenda is to discuss about the research project  proposal which includes the details about the literature review, previous research papers, budget and technical documentation.
 
-Specific questions asked (and who asked them)
+**Specific questions asked (and who asked them)**
 
 What is the budget for this ? 
 
@@ -38,7 +38,7 @@ What are methodologies?
 
 
 
-Specific answers given (and who gave them)
+**Specific answers given (and who gave them)**
 
 The budget for this project is nearly from 15000$ to 17000$.
 
@@ -65,6 +65,6 @@ The methodologies are data analysis,data source,Security etc.
 > Answered by all members of the team.
 
 
-Action items: what have you decided you will show the client in your next meeting
+**Action items: what have you decided you will show the client in your next meeting**
 
 Need to analyze more about the budget and literature review should be shared by all the team members in order to get the knowledge to everyone in the team.
