@@ -11,17 +11,29 @@ Meeting agenda
 The meeting agenda is to discuss about the research project  proposal which includes the details about the literature review, previous research papers, budget and technical documentation.
 
 Specific questions asked (and who asked them)
+
 What is the budget for this ? 
+
 > Asked By Client
+
 how much time is required to complete this?
+
 > Asked By Client
+
 What are the problems with existing systems?
+
 > Asked By Client
+
 what are the outcomes of this project?
+
 > Asked By Client
+
 Who is doing the literature review and how many papers did you analyzed?
+
 > Asked By Client
+
 What are methodologies?
+
 > Asked By Client
 
 
