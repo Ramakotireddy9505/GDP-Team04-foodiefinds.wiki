@@ -1,9 +1,13 @@
 **Who was present**
 
 Spandana Pandi
+
 Akhila Mylavarapu
+
 Jahnavi chava
-Malaya Sugandhin
+
+Malaya Sugandhini
+
 Ramakoti Ragipindi
 
 **Meeting agenda**
@@ -50,7 +54,7 @@ The time  required to complete this is around 8 to 9 months.
 
 The main problem with existing systems is Security.
 
-> Answered by Ramakoti,Jahnavi,Ramakoti
+> Answered by Ramakoti,Jahnavi,Akhila
 
 The outcomes of this project is providing the secured systems with high faster, availablity and scalability.
 
