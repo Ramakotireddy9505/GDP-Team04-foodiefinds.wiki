@@ -1,4 +1,4 @@
-1. What tasks from the previous iteration plan did not get completed?  Why did they not get completed?
+* 1. What tasks from the previous iteration plan did not get completed?  Why did they not get completed?
 
 **Design the Layout:**
  Status: Not completed because we’re still deciding on the best layout to ensure a great user experience.
