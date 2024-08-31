@@ -40,3 +40,4 @@ Software Requirement Specification -- https://github.com/Ramakotireddy9505/GDP-T
 Link to Seed Data: https://github.com/Ramakotireddy9505/GDP-Team04-foodiefinds/wiki/Seed-Data
 
 Client Meeting minutes 2 -- https://github.com/Ramakotireddy9505/GDP-Team04-foodiefinds/wiki/Client-Meeting-Minutes-II
+Link to Iteration Plan Week2--- https://github.com/Ramakotireddy9505/GDP-Team04-foodiefinds/wiki/Iteration-Plan:-Week-2
