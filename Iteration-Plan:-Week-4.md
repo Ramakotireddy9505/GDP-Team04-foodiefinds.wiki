@@ -13,7 +13,7 @@
 - **CSS styling to the home page and begin implementing its functionality.**
   - **Description:** Apply CSS styling to the home page and start developing its functionality for a better user experience.
 
-- **Planed to implement the next task of adding restaurants to the homepage.**
+- **Planned to implement the next task of adding restaurants to the homepage.**
   - **Description:** The next task is to add restaurant listings with names, images, and ratings to the homepage.
 
 - **Apply gradient backgrounds and center-align forms using CSS for the Login, Signup, Profile, and Menu pages.**
