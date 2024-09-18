@@ -46,3 +46,10 @@ Link to Iteration Plan Week2--- https://github.com/Ramakotireddy9505/GDP-Team04-
 Client Meeting Minutes -- https://github.com/Ramakotireddy9505/GDP-Team04-foodiefinds/wiki/Client-Meeting-Minutes
 
 Iteration Plan: Week 3 --  https://github.com/Ramakotireddy9505/GDP-Team04-foodiefinds/wiki/Iteration-Plan:-Week-3
+
+client meeting minutes 2 -- https://github.com/Ramakotireddy9505/GDP-Team04-foodiefinds/wiki/Client-Meeting-Minutes-2
+
+Iteration Plan: Week 4 -- https://github.com/Ramakotireddy9505/GDP-Team04-foodiefinds/wiki/Iteration-Plan:-Week-4
+
+
+
