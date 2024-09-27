@@ -30,7 +30,7 @@
 | Akhila Mylavarapu    | Add CSS styling to the home page and begin implementing its functionality           | Ensure CSS styling is applied correctly on the home page and confirm that initial functionality has been implemented. |
 | Spandana Pandi        | API implementation for the authentication | Confirm that the authentication API is correctly implemented and properly handles user login and registration requests.|
 | Ramakoti Reddy Ragipindi             |  Add restaurants to home page and helping to my teammates | Check that restaurant listings are added to the home page and verify that support is provided to teammates as needed. |
-| Sugandini            | Created the database structure for reservations, connected GitHub to Firebase, and are currently managing and validating reservation entries.|Verify that the reservation database is correctly structured, GitHub is integrated with MangoDB, and reservation entries are accurately recorded and validated.|
+| Sugandini            | Created the database structure for reservations, connected GitHub to MangoDB, and are currently managing and validating reservation entries.|Verify that the reservation database is correctly structured, GitHub is integrated with MangoDB, and reservation entries are accurately recorded and validated.|
 
 ### Concrete Plan for Demonstrating Task Completion
 
@@ -60,7 +60,7 @@
      - Confirm that support is effectively provided to teammates.
 
 5. **Sugandini**
-   - **Task:** Develop the reservation management system, connect GitHub to Firebase, and manage reservation entries.
+   - **Task:** Develop the reservation management system, connect GitHub to MangoDB, and manage reservation entries.
    - **Verification:**
      - Demonstrate reservation system functionality in staging.
      - Verify that GitHub is connected to MangoDB.
