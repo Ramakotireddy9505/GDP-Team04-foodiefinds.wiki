@@ -51,5 +51,7 @@ client meeting minutes 2 -- https://github.com/Ramakotireddy9505/GDP-Team04-food
 
 Iteration Plan: Week 4 -- https://github.com/Ramakotireddy9505/GDP-Team04-foodiefinds/wiki/Iteration-Plan:-Week-4
 
+Iteration Plan: Week 6 -- https://github.com/Ramakotireddy9505/GDP-Team04-foodiefinds/wiki/Iteration-Plan:-Week-6
+
 
 
