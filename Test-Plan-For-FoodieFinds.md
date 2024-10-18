@@ -158,4 +158,63 @@ The functional requirements can be grouped into related features for testing:
   - Edge cases: Test performance with large numbers of favorite items.
 - **Pass/Fail Criteria**: Users should be able to manage their favorites seamlessly.
 
+# System Registration and Authentication
+
+| Requirement | Test Case Description                                         | Test Type   | Person Responsible | Completed          |
+|-------------|---------------------------------------------------------------|-------------|--------------------|--------------------|
+| FR 1.1      | Validate user-provided personal information during registration| Unit        | Malaya Sugandhini   | November 10, 2024  |
+| FR 1.2      | Authenticate users during the login process                   | Unit        | Rama Koti           | November 12, 2024  |
+
+# Restaurant Exploration and Management
+
+| Requirement | Test Case Description                                         | Test Type   | Person Responsible | Completed          |
+|-------------|---------------------------------------------------------------|-------------|--------------------|--------------------|
+| FR 2.1      | Allow users to navigate through the app to discover restaurants| UI          | Jahnavi             | November 15, 2024  |
+| FR 2.2      | Enable users to search for restaurants based on ratings and preferred cuisines | UI | Akhila | November 18, 2024  |
+| FR 2.3      | Facilitate admin input for adding restaurants and reviews      | Integration | Spandana            | November 25, 2024  |
+
+# Integration with Restaurant Data Sources
+
+| Requirement | Test Case Description                                         | Test Type   | Person Responsible | Completed          |
+|-------------|---------------------------------------------------------------|-------------|--------------------|--------------------|
+| FR 3.1      | Communicate with restaurant APIs for data retrieval            | Integration | Malaya Sugandhini   | October 30, 2024   |
+| FR 3.2      | Retrieve up-to-date information on restaurant availability and menus | Integration | Rama Koti | November 3, 2024   |
+
+# Personalized Restaurant Search
+
+| Requirement | Test Case Description                                         | Test Type   | Person Responsible | Completed          |
+|-------------|---------------------------------------------------------------|-------------|--------------------|--------------------|
+| FR 4.1      | Provide access to the restaurant search feature               | UI          | Jahnavi             | November 1, 2024   |
+| FR 4.2      | Allow users to enter search keywords and select filters       | UI          | Akhila              | November 20, 2024  |
+
+# Admin Review Management
+
+| Requirement | Test Case Description                                         | Test Type   | Person Responsible | Completed          |
+|-------------|---------------------------------------------------------------|-------------|--------------------|--------------------|
+| FR 5.1      | Provide access to the restaurant management interface for admins | UI        | Spandana            | November 7, 2024   |
+| FR 5.2      | Include admin-contributed reviews in the restaurant profiles   | Integration | Malaya Sugandhini   | November 6, 2024   |
+
+# Sorting of Restaurant Reviews
+
+| Requirement | Test Case Description                                         | Test Type   | Person Responsible | Completed          |
+|-------------|---------------------------------------------------------------|-------------|--------------------|--------------------|
+| FR 6.1      | Provide access to the reviews section of a restaurant          | UI          | Rama Koti           | November 2, 2024   |
+| FR 6.2      | Allow users to select sorting criteria for reviews            | UI          | Jahnavi             | November 8, 2024   |
+
+# Restaurant Reservation Management
+
+| Requirement | Test Case Description                                         | Test Type   | Person Responsible | Completed          |
+|-------------|---------------------------------------------------------------|-------------|--------------------|--------------------|
+| FR 7.1      | Offer a reservation section for users to book reservations at restaurants | UI | Akhila | November 4, 2024   |
+| FR 7.2      | Allow users to select restaurant, date, time, and party size for the reservation | Integration | Spandana | November 5, 2024   |
+
+# Favorites Management
+
+| Requirement | Test Case Description                                         | Test Type   | Person Responsible | Completed          |
+|-------------|---------------------------------------------------------------|-------------|--------------------|--------------------|
+| FR 8.1      | Provide users with the ability to mark restaurants or recipes as favorites | UI | Malaya Sugandhini | November 10, 2024  |
+| FR 8.2      | Allow users to view a list of their favorite restaurants or recipes | UI | Rama Koti | November 12, 2024  |
+| FR 8.3      | Enable users to remove restaurants from their favorites list   | Integration | Jahnavi             | November 3, 2024   |
+
+
 
