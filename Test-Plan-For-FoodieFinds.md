@@ -1,4 +1,3 @@
-# Test Plan for FoodieFinds
 
 ## 1. Introduction
 This document outlines the test plan for the **FoodieFinds** application, developed using Node.Js and MongoDB. The goals of this plan are to ensure that the application meets the specified functional requirements, including System Registration and Authentication, Restaurant Exploration and Management, and Admin Review Management.  
