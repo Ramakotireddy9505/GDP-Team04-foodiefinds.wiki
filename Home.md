@@ -57,3 +57,5 @@ Iteration Plan: Week 6 -- https://github.com/Ramakotireddy9505/GDP-Team04-foodie
 Iteration Plan: Week 9 -- https://github.com/Ramakotireddy9505/GDP-Team04-foodiefinds/wiki/Iteration-Plan:-Week-9
 
 TestPlan 1 wiki----https://github.com/Ramakotireddy9505/GDP-Team04-foodiefinds/wiki/Test-Plan-For-FoodieFinds
+
+User Documentation -- https://github.com/Ramakotireddy9505/GDP-Team04-foodiefinds/wiki/User-Documentation
