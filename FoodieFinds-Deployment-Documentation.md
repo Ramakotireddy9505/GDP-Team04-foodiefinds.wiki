@@ -1,4 +1,4 @@
-# Deployment Documentation – FoodieFinds
+
 
 ## 1) Requirements for Deploying FoodieFinds Code
 To successfully deploy the FoodieFinds application, we need the following:
