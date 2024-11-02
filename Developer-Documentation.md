@@ -11,12 +11,12 @@ For more in-depth technical information, please refer to the project wiki: [Food
 
 ## Tools and Services
 
-### Frontend
-- **HTML**: Structures the web pages.
+### Frontend Development
+- **HTML**: Used to structure the web pages and define the content layout.
 - **CSS**: Styles the frontend for a responsive and visually appealing design.
 - **JavaScript**: Adds interactivity, allowing users to filter restaurants and view reviews.
 
-### Backend
+### Backend Development
 - **Node.js**: Provides a server-side environment for efficient data handling.
 - **Express.js**: A framework that simplifies API development, routing, and middleware use.
 
