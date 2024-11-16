@@ -66,3 +66,5 @@ Developer Documentation -- https://github.com/Ramakotireddy9505/GDP-Team04-foodi
 
 Deployment Documentation: https://github.com/Ramakotireddy9505/GDP-Team04-foodiefinds/wiki/FoodieFinds-Deployment-Documentation
 
+Burndown Checklist:  https://github.com/Ramakotireddy9505/GDP-Team04-foodiefinds/wiki/Burndown-Checklist
+
