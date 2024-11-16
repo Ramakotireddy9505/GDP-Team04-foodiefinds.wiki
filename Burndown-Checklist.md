@@ -2,6 +2,12 @@
 
 
 ### Completed (Completely tested and working)
+### Features
+- Validate user-provided personal information during registration.
+- Authenticate users during the login process.
+- Allow users to navigate through the app to discover restaurants.
+- Facilitate admin input for adding restaurants and reviews.
+- Retrieve up-to-date information on restaurant availability and menus.
 
 | Requirement | Test Case Description | Test Type | Test Source |
 |-------------|-----------------------|-----------|-------------|
@@ -11,7 +17,12 @@
 | FR 2.3 | Facilitate admin input for adding restaurants and reviews | Unit testing | [Testcase2.3](#) |
 | FR 3.2 | Retrieve up-to-date information on restaurant availability and menus | Unit testing | [Testcase3.2](#) |
 
-### Completed (Has tests but needs more tests or fixes)
+## **Completed (Has Tests but Needs More Tests or Fixes)**
+
+### Features
+- Provide access to the restaurant management interface for admins.
+- Provide access to the reviews section of a restaurant.
+- Offer a reservation section for users to book reservations at restaurants.
 
 | Requirement | Test Case Description | Test Type | Test Source |
 |-------------|-----------------------|-----------|-------------|
